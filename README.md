@@ -85,9 +85,9 @@ This project focuses on analyzing a Zepto-style quick-commerce product dataset u
 |---|---|
 | `Dataset_Zepto_Ecommerce_Sales.csv` | Original dataset |
 | `Zepto_Ecommerce_Sales_Analysis.sql` | SQL queries and analysis |
-| `SQL_Query_Results_Dataset.pdf` | SQL query results and screenshots |
-| `Zepto_SQL_Project_Intro.pdf` | Project introduction and overview |
-| `images/Zepto_Ecommerce_Sales_Analysis.webp` | Project infographic |
+| `SQL_Query_Results_Dataset.pdf` | SQL query results |
+| `Zepto_SQL_Project_Intro.pdf` | Project introduction |
+| `Zepto_Ecommerce_Sales_Analysis.jpeg` | Project infographic |
 
 ## 🚀 How to Run This Project
 
