@@ -6,7 +6,7 @@ This project focuses on analyzing a Zepto-style quick-commerce product dataset u
 
 ## 🖼️ Project Preview
 
-![Zepto E-commerce Sales Analysis](images/Zepto_Ecommerce_Sales_Analysis.webp)
+![Zepto E-commerce Sales Analysis](images/Zepto_Ecommerce_Sales_Analysis.jpeg)
 
 ## 📂 Dataset Information
 
